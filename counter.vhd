@@ -1,4 +1,4 @@
-entity programmable_counter is
+entity counter is
 
     generic (WIDTH : integer := 8);
 
@@ -9,9 +9,9 @@ entity programmable_counter is
         direction: in bit;
         count : out bit_vector(WIDTH-1 downto 0)
     );
-    end entity programmable_counter;
+    end entity counter;
 
-architecture rtl of programmable_counter is
+architecture rtl of counter is
 
     signal count_reg : bit_vector(WIDTH-1 downto 0);
     

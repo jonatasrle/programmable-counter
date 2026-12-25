@@ -1,0 +1,7 @@
+v 4
+file . "tb_counter.vhd" "8f7c24c5b8f632fb544283c7f17ab253b782ba7d" "20261225010058.073":
+  entity tb_counter at 1( 0) + 0 on 13;
+  architecture simulation of tb_counter at 4( 48) + 0 on 14;
+file . "counter.vhd" "d812230d470302823287b3e48bc54088e45a28b9" "20261225010058.073":
+  entity counter at 1( 0) + 0 on 11;
+  architecture rtl of counter at 14( 256) + 0 on 12;
