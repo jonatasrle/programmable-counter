@@ -1,9 +1,12 @@
 entity tb_counter is
+
+     generic (
+        WIDTH : integer range 1 to 16 := 4
+    );
+
 end entity tb_counter;
 
 architecture simulation of tb_counter is
-
-    constant WIDTH : integer := 4;
 
     signal clk       : bit := '0';
     signal enable    : bit := '0';
