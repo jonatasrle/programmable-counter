@@ -1,0 +1,247 @@
+module counter
+  (input  clk,
+   input  enable,
+   input  rst,
+   input  direction,
+   output [9:0] count);
+  (* src="counter.vhd:16.12" *) wire [9:0] count_reg;
+  (* src="counter.vhd:37.46" *) wire n5;
+  (* src="counter.vhd:37.50" *) wire n7;
+  (* src="counter.vhd:40.55" *) wire n8;
+  (* src="counter.vhd:40.42" *) wire n10;
+  (* src="counter.vhd:42.59" *) wire n11;
+  (* src="counter.vhd:42.46" *) wire n12;
+  (* src="counter.vhd:42.42" *) wire n14;
+  (* src="counter.vhd:39.21" *) wire n15;
+  (* src="counter.vhd:37.46" *) wire n17;
+  (* src="counter.vhd:37.50" *) wire n18;
+  (* src="counter.vhd:40.55" *) wire n19;
+  (* src="counter.vhd:40.42" *) wire n20;
+  (* src="counter.vhd:42.59" *) wire n21;
+  (* src="counter.vhd:42.46" *) wire n22;
+  (* src="counter.vhd:42.42" *) wire n23;
+  (* src="counter.vhd:39.21" *) wire n24;
+  (* src="counter.vhd:37.46" *) wire n25;
+  (* src="counter.vhd:37.50" *) wire n26;
+  (* src="counter.vhd:40.55" *) wire n27;
+  (* src="counter.vhd:40.42" *) wire n28;
+  (* src="counter.vhd:42.59" *) wire n29;
+  (* src="counter.vhd:42.46" *) wire n30;
+  (* src="counter.vhd:42.42" *) wire n31;
+  (* src="counter.vhd:39.21" *) wire n32;
+  (* src="counter.vhd:37.46" *) wire n33;
+  (* src="counter.vhd:37.50" *) wire n34;
+  (* src="counter.vhd:40.55" *) wire n35;
+  (* src="counter.vhd:40.42" *) wire n36;
+  (* src="counter.vhd:42.59" *) wire n37;
+  (* src="counter.vhd:42.46" *) wire n38;
+  (* src="counter.vhd:42.42" *) wire n39;
+  (* src="counter.vhd:39.21" *) wire n40;
+  (* src="counter.vhd:37.46" *) wire n41;
+  (* src="counter.vhd:37.50" *) wire n42;
+  (* src="counter.vhd:40.55" *) wire n43;
+  (* src="counter.vhd:40.42" *) wire n44;
+  (* src="counter.vhd:42.59" *) wire n45;
+  (* src="counter.vhd:42.46" *) wire n46;
+  (* src="counter.vhd:42.42" *) wire n47;
+  (* src="counter.vhd:39.21" *) wire n48;
+  (* src="counter.vhd:37.46" *) wire n49;
+  (* src="counter.vhd:37.50" *) wire n50;
+  (* src="counter.vhd:40.55" *) wire n51;
+  (* src="counter.vhd:40.42" *) wire n52;
+  (* src="counter.vhd:42.59" *) wire n53;
+  (* src="counter.vhd:42.46" *) wire n54;
+  (* src="counter.vhd:42.42" *) wire n55;
+  (* src="counter.vhd:39.21" *) wire n56;
+  (* src="counter.vhd:37.46" *) wire n57;
+  (* src="counter.vhd:37.50" *) wire n58;
+  (* src="counter.vhd:40.55" *) wire n59;
+  (* src="counter.vhd:40.42" *) wire n60;
+  (* src="counter.vhd:42.59" *) wire n61;
+  (* src="counter.vhd:42.46" *) wire n62;
+  (* src="counter.vhd:42.42" *) wire n63;
+  (* src="counter.vhd:39.21" *) wire n64;
+  (* src="counter.vhd:37.46" *) wire n65;
+  (* src="counter.vhd:37.50" *) wire n66;
+  (* src="counter.vhd:40.55" *) wire n67;
+  (* src="counter.vhd:40.42" *) wire n68;
+  (* src="counter.vhd:42.59" *) wire n69;
+  (* src="counter.vhd:42.46" *) wire n70;
+  (* src="counter.vhd:42.42" *) wire n71;
+  (* src="counter.vhd:39.21" *) wire n72;
+  (* src="counter.vhd:37.46" *) wire n73;
+  (* src="counter.vhd:37.50" *) wire n74;
+  (* src="counter.vhd:40.55" *) wire n75;
+  (* src="counter.vhd:40.42" *) wire n76;
+  (* src="counter.vhd:42.59" *) wire n77;
+  (* src="counter.vhd:42.46" *) wire n78;
+  (* src="counter.vhd:42.42" *) wire n79;
+  (* src="counter.vhd:39.21" *) wire n80;
+  (* src="counter.vhd:37.46" *) wire n81;
+  (* src="counter.vhd:37.50" *) wire n82;
+  (* src="counter.vhd:31.13" *) wire [9:0] n89;
+  (* src="counter.vhd:31.13" *) wire [9:0] n90;
+  (* src="counter.vhd:28.13" *) wire [9:0] n93;
+  (* src="counter.vhd:26.9" *) reg [9:0] n98;
+  assign count = count_reg; //(module output)
+  /*# counter.vhd:16:12 */
+  assign count_reg = n98; // (signal)
+  /*# counter.vhd:37:46 */
+  assign n5 = count_reg[0]; // extract
+  /*# counter.vhd:37:50 */
+  assign n7 = n5 ^ (* src="counter.vhd:37.50" *) 1'b1;
+  /*# counter.vhd:40:55 */
+  assign n8 = count_reg[0]; // extract
+  /*# counter.vhd:40:42 */
+  assign n10 = n8 & (* src="counter.vhd:40.42" *) 1'b1;
+  /*# counter.vhd:42:59 */
+  assign n11 = count_reg[0]; // extract
+  /*# counter.vhd:42:46 */
+  assign n12 = ~(* src="counter.vhd:42.46" *) n11;
+  /*# counter.vhd:42:42 */
+  assign n14 = n12 & (* src="counter.vhd:42.42" *) 1'b1;
+  /*# counter.vhd:39:21 */
+  assign n15 = direction ? (* src="counter.vhd:39.21" *) n10 : n14;
+  /*# counter.vhd:37:46 */
+  assign n17 = count_reg[1]; // extract
+  /*# counter.vhd:37:50 */
+  assign n18 = n17 ^ (* src="counter.vhd:37.50" *) n15;
+  /*# counter.vhd:40:55 */
+  assign n19 = count_reg[1]; // extract
+  /*# counter.vhd:40:42 */
+  assign n20 = n19 & (* src="counter.vhd:40.42" *) n15;
+  /*# counter.vhd:42:59 */
+  assign n21 = count_reg[1]; // extract
+  /*# counter.vhd:42:46 */
+  assign n22 = ~(* src="counter.vhd:42.46" *) n21;
+  /*# counter.vhd:42:42 */
+  assign n23 = n22 & (* src="counter.vhd:42.42" *) n15;
+  /*# counter.vhd:39:21 */
+  assign n24 = direction ? (* src="counter.vhd:39.21" *) n20 : n23;
+  /*# counter.vhd:37:46 */
+  assign n25 = count_reg[2]; // extract
+  /*# counter.vhd:37:50 */
+  assign n26 = n25 ^ (* src="counter.vhd:37.50" *) n24;
+  /*# counter.vhd:40:55 */
+  assign n27 = count_reg[2]; // extract
+  /*# counter.vhd:40:42 */
+  assign n28 = n27 & (* src="counter.vhd:40.42" *) n24;
+  /*# counter.vhd:42:59 */
+  assign n29 = count_reg[2]; // extract
+  /*# counter.vhd:42:46 */
+  assign n30 = ~(* src="counter.vhd:42.46" *) n29;
+  /*# counter.vhd:42:42 */
+  assign n31 = n30 & (* src="counter.vhd:42.42" *) n24;
+  /*# counter.vhd:39:21 */
+  assign n32 = direction ? (* src="counter.vhd:39.21" *) n28 : n31;
+  /*# counter.vhd:37:46 */
+  assign n33 = count_reg[3]; // extract
+  /*# counter.vhd:37:50 */
+  assign n34 = n33 ^ (* src="counter.vhd:37.50" *) n32;
+  /*# counter.vhd:40:55 */
+  assign n35 = count_reg[3]; // extract
+  /*# counter.vhd:40:42 */
+  assign n36 = n35 & (* src="counter.vhd:40.42" *) n32;
+  /*# counter.vhd:42:59 */
+  assign n37 = count_reg[3]; // extract
+  /*# counter.vhd:42:46 */
+  assign n38 = ~(* src="counter.vhd:42.46" *) n37;
+  /*# counter.vhd:42:42 */
+  assign n39 = n38 & (* src="counter.vhd:42.42" *) n32;
+  /*# counter.vhd:39:21 */
+  assign n40 = direction ? (* src="counter.vhd:39.21" *) n36 : n39;
+  /*# counter.vhd:37:46 */
+  assign n41 = count_reg[4]; // extract
+  /*# counter.vhd:37:50 */
+  assign n42 = n41 ^ (* src="counter.vhd:37.50" *) n40;
+  /*# counter.vhd:40:55 */
+  assign n43 = count_reg[4]; // extract
+  /*# counter.vhd:40:42 */
+  assign n44 = n43 & (* src="counter.vhd:40.42" *) n40;
+  /*# counter.vhd:42:59 */
+  assign n45 = count_reg[4]; // extract
+  /*# counter.vhd:42:46 */
+  assign n46 = ~(* src="counter.vhd:42.46" *) n45;
+  /*# counter.vhd:42:42 */
+  assign n47 = n46 & (* src="counter.vhd:42.42" *) n40;
+  /*# counter.vhd:39:21 */
+  assign n48 = direction ? (* src="counter.vhd:39.21" *) n44 : n47;
+  /*# counter.vhd:37:46 */
+  assign n49 = count_reg[5]; // extract
+  /*# counter.vhd:37:50 */
+  assign n50 = n49 ^ (* src="counter.vhd:37.50" *) n48;
+  /*# counter.vhd:40:55 */
+  assign n51 = count_reg[5]; // extract
+  /*# counter.vhd:40:42 */
+  assign n52 = n51 & (* src="counter.vhd:40.42" *) n48;
+  /*# counter.vhd:42:59 */
+  assign n53 = count_reg[5]; // extract
+  /*# counter.vhd:42:46 */
+  assign n54 = ~(* src="counter.vhd:42.46" *) n53;
+  /*# counter.vhd:42:42 */
+  assign n55 = n54 & (* src="counter.vhd:42.42" *) n48;
+  /*# counter.vhd:39:21 */
+  assign n56 = direction ? (* src="counter.vhd:39.21" *) n52 : n55;
+  /*# counter.vhd:37:46 */
+  assign n57 = count_reg[6]; // extract
+  /*# counter.vhd:37:50 */
+  assign n58 = n57 ^ (* src="counter.vhd:37.50" *) n56;
+  /*# counter.vhd:40:55 */
+  assign n59 = count_reg[6]; // extract
+  /*# counter.vhd:40:42 */
+  assign n60 = n59 & (* src="counter.vhd:40.42" *) n56;
+  /*# counter.vhd:42:59 */
+  assign n61 = count_reg[6]; // extract
+  /*# counter.vhd:42:46 */
+  assign n62 = ~(* src="counter.vhd:42.46" *) n61;
+  /*# counter.vhd:42:42 */
+  assign n63 = n62 & (* src="counter.vhd:42.42" *) n56;
+  /*# counter.vhd:39:21 */
+  assign n64 = direction ? (* src="counter.vhd:39.21" *) n60 : n63;
+  /*# counter.vhd:37:46 */
+  assign n65 = count_reg[7]; // extract
+  /*# counter.vhd:37:50 */
+  assign n66 = n65 ^ (* src="counter.vhd:37.50" *) n64;
+  /*# counter.vhd:40:55 */
+  assign n67 = count_reg[7]; // extract
+  /*# counter.vhd:40:42 */
+  assign n68 = n67 & (* src="counter.vhd:40.42" *) n64;
+  /*# counter.vhd:42:59 */
+  assign n69 = count_reg[7]; // extract
+  /*# counter.vhd:42:46 */
+  assign n70 = ~(* src="counter.vhd:42.46" *) n69;
+  /*# counter.vhd:42:42 */
+  assign n71 = n70 & (* src="counter.vhd:42.42" *) n64;
+  /*# counter.vhd:39:21 */
+  assign n72 = direction ? (* src="counter.vhd:39.21" *) n68 : n71;
+  /*# counter.vhd:37:46 */
+  assign n73 = count_reg[8]; // extract
+  /*# counter.vhd:37:50 */
+  assign n74 = n73 ^ (* src="counter.vhd:37.50" *) n72;
+  /*# counter.vhd:40:55 */
+  assign n75 = count_reg[8]; // extract
+  /*# counter.vhd:40:42 */
+  assign n76 = n75 & (* src="counter.vhd:40.42" *) n72;
+  /*# counter.vhd:42:59 */
+  assign n77 = count_reg[8]; // extract
+  /*# counter.vhd:42:46 */
+  assign n78 = ~(* src="counter.vhd:42.46" *) n77;
+  /*# counter.vhd:42:42 */
+  assign n79 = n78 & (* src="counter.vhd:42.42" *) n72;
+  /*# counter.vhd:39:21 */
+  assign n80 = direction ? (* src="counter.vhd:39.21" *) n76 : n79;
+  /*# counter.vhd:37:46 */
+  assign n81 = count_reg[9]; // extract
+  /*# counter.vhd:37:50 */
+  assign n82 = n81 ^ (* src="counter.vhd:37.50" *) n80;
+  /*# counter.vhd:31:13 */
+  assign n89 = {n82, n74, n66, n58, n50, n42, n34, n26, n18, n7};
+  /*# counter.vhd:31:13 */
+  assign n90 = enable ? (* src="counter.vhd:31.13" *) n89 : count_reg;
+  /*# counter.vhd:28:13 */
+  assign n93 = rst ? (* src="counter.vhd:28.13" *) 10'b0000000000 : n90;
+  /*# counter.vhd:26:9 */
+  (* src="counter.vhd:26.9" *) always @(posedge clk)
+    n98 <= n93;
+endmodule
+

@@ -43,7 +43,7 @@ architecture simulation of tb_counter is
 
 begin
 
-    DUT : entity work.programmable_counter(rtl)
+    DUT : entity work.counter(rtl)
 
         generic map (
             WIDTH => WIDTH

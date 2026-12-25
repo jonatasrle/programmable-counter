@@ -1,0 +1,30 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71+211 (git sha1 bc7e35f27, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
+
+-- Running command `read_verilog build/formal/counter_4.v counter_formal.v; chparam -set WIDTH 4 counter_formal; hierarchy -check -top counter_formal; proc; flatten; setattr -unset init w:*; opt; dffunmap; check -assert; sat -seq 2 -prove-skip 1 -prove ok 1 -verify -show-ports' --
+
+1. Executing Verilog-2005 frontend: build/formal/counter_4.v
+Parsing Verilog input from `build/formal/counter_4.v' to AST representation.
+Generating RTLIL representation for module `\counter'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: counter_formal.v
+Parsing Verilog input from `counter_formal.v' to AST representation.
+Generating RTLIL representation for module `\counter_formal'.
+Successfully finished Verilog frontend.
+Parameter \WIDTH = 4
+
+3. Executing AST frontend in derive mode using pre-parsed AST for module `\counter_formal'.
+Parameter \WIDTH = 4
+Generating RTLIL representation for module `$paramod\counter_formal\WIDTH=s32'00000000000000000000000000000100'.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \counter_formal
+ERROR: Module `\programmable_counter' referenced in module `\counter_formal' in cell `\DUT' is not part of the design.
