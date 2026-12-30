@@ -53,7 +53,30 @@ try {
         if ($LASTEXITCODE -ne 0) { throw "SAT verification failed for WIDTH = $Width." }
     }
 
-    Write-Host "Simulation and SAT verification passed for all widths 1..$MaxWidth."
+    foreach ($Width in 4, 8, 16) {
+        if ($Width -gt $MaxWidth) { continue }
+
+        $Netlist = "build/formal/counter_$Width.v"
+        $Mapped = "build/counter_${Width}_mapped.v"
+
+        Write-Host "Synthesis: WIDTH = $Width"
+
+        & $Yosys -l "build/counter_${Width}_yosys.log" -p "read_verilog $Netlist; hierarchy -check -top counter; synth -top counter; stat; ltp -noff; write_verilog -noattr $Mapped"
+
+        if ($LASTEXITCODE -ne 0) {
+            throw "Synthesis failed for WIDTH = $Width."
+        }
+
+        Write-Host "Post-mapping verification: WIDTH = $Width"
+
+        & $Yosys -l "build/formal/proof_mapped_$Width.log" -p "read_verilog $Mapped counter_formal.v; chparam -set WIDTH $Width counter_formal; hierarchy -check -top counter_formal; proc; flatten; setattr -unset init w:*; opt; dffunmap; check -assert; sat -seq 2 -prove-skip 1 -prove ok 1 -verify -show-ports"
+
+        if ($LASTEXITCODE -ne 0) {
+            throw "Post-mapping verification failed for WIDTH = $Width."
+        }
+    }
+
+    Write-Host "All verification and synthesis stages passed."
 }
 finally {
     Pop-Location

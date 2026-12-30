@@ -175,9 +175,39 @@ gtkwave counter.vcd
 
 </details>
 
+## 📊 Generic logic synthesis
+
+The counter was synthesized using Yosys 0.71+211 and its default ABC mapping flow for three representative configurations.
+
+| Metric | WIDTH = 4 | WIDTH = 8 | WIDTH = 16 |
+| :--- | ---: | ---: | ---: |
+| Total generic cells | 16 | 34 | 74 |
+| Combinational cells | 12 | 26 | 58 |
+| Flip-flops | 4 | 8 | 16 |
+| Longest topological path | 4 | 7 | 11 |
+| Post-mapping SAT verification | PASS | PASS | PASS |
+
+The results confirm one flip-flop per counter bit. The mapped combinational network grows with the configured width.
+
+In all three configurations, the longest topological path starts at the direction input and reaches the logic feeding the most significant counter bit.
+
+The mapped netlists were verified using the same SAT-based next-state property as the original designs. All three proofs succeeded, bringing the total to **19 successful formal verification runs**.
+
+### Reproduce the synthesis and post-mapping verification
+
+```powershell
+foreach ($w in 4, 8, 16) {
+    yosys -l "build/counter_${w}_yosys.log" -p "read_verilog build/formal/counter_${w}.v; hierarchy -check -top counter; synth -top counter; stat; ltp -noff; write_verilog -noattr build/counter_${w}_mapped.v"
+
+    yosys -l "build/formal/proof_mapped_${w}.log" -p "read_verilog build/counter_${w}_mapped.v counter_formal.v; chparam -set WIDTH $w counter_formal; hierarchy -check -top counter_formal; proc; flatten; setattr -unset init w:*; opt; dffunmap; check -assert; sat -seq 2 -prove-skip 1 -prove ok 1 -verify -show-ports"
+}
+```
+
+These measurements describe generic cell counts and topological depth, not physical area, timing delay, maximum clock frequency or power consumption.
+
 ## 📊 Results and limitations
 
-**Completed:** RTL implementation, functional simulation and SAT-based logical verification for widths 1–16.
+**Completed:** RTL implementation, functional simulation and SAT-based logical verification for widths 1–16, plus generic logic synthesis and post-mapping formal verification for widths 4, 8 and 16.
 
 The design was translated into Verilog for formal checking. No technology-specific mapping, FPGA implementation, physical implementation, static timing analysis (STA) or power measurement was performed. No claims are made about silicon area, FPGA resource utilization, Fmax, propagation delay or power consumption.
 
