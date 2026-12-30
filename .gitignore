@@ -1,0 +1,16 @@
+# GHDL
+*.cf
+*.o
+/tb_counter
+/tb_counter.exe
+
+# Simulation waveforms
+*.vcd
+*.ghw
+*.fst
+
+# Synthesis and generated files
+/build/
+
+# Logs
+*.log

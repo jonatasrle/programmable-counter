@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Parameterizable Up/Down Counter — VHDL RTL study</title>
+  <desc id="desc">A four-bit increment takes the state from binary 0111 to 1000 on a rising clock edge when reset is low, enable is high, and direction is up.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#17212e" stroke-width="0.6"/></pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3.5" orient="auto"><path d="M0 0L6 3.5L0 7Z" fill="#ff5058"/></marker>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="#0d1117"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <path d="M0 16Q0 0 16 0H6V320H0Z" fill="#ff5058"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="44" y="44" fill="#ff747b" font-size="13" letter-spacing="2">DIGITAL DESIGN / SEQUENTIAL RTL</text>
+    <text x="42" y="114" fill="#f0f3f6" font-size="54" font-weight="700">UP/DOWN</text>
+    <text x="42" y="177" fill="#f0f3f6" font-size="54" font-weight="700">COUNTER</text>
+    <text x="44" y="211" fill="#c0c9d5" font-size="19">One toggle network. Two directions.</text>
+    <path d="M44 245H553" stroke="#30363d"/>
+    <text x="44" y="280" fill="#d0d7de" font-size="13" letter-spacing="1">PARAMETERIZABLE</text>
+    <text x="229" y="280" fill="#d0d7de" font-size="13" letter-spacing="1">SYNCHRONOUS</text>
+    <text x="398" y="280" fill="#d0d7de" font-size="13" letter-spacing="1">SAT-VERIFIED</text>
+    <text x="623" y="53" fill="#ff747b" font-size="13" letter-spacing="1">4-BIT EXAMPLE / INCREMENT</text>
+    <rect x="623" y="73" width="178" height="75" rx="8" fill="#141c27" stroke="#3c4757"/>
+    <text x="640" y="98" fill="#9eabbc" font-size="12">CURRENT STATE</text>
+    <text x="640" y="130" fill="#f0f3f6" font-size="29" font-family="monospace" font-weight="700">0111</text>
+    <path d="M801 110H818" stroke="#ff5058" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="827" y="83" width="126" height="54" rx="8" fill="#271b27" stroke="#ff5058" stroke-width="2"/>
+    <text x="890" y="106" fill="#ff747b" font-size="12" text-anchor="middle">TOGGLE</text>
+    <text x="890" y="124" fill="#f0f3f6" font-size="15" text-anchor="middle" font-weight="700">+1</text>
+    <path d="M953 110H970" stroke="#ff5058" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="979" y="73" width="178" height="75" rx="8" fill="#141c27" stroke="#3c4757"/>
+    <text x="996" y="98" fill="#9eabbc" font-size="12">NEXT STATE</text>
+    <text x="996" y="130" fill="#f0f3f6" font-size="29" font-family="monospace" font-weight="700">1000</text>
+    <text x="623" y="179" fill="#9eabbc" font-size="12">rst = 0</text>
+    <text x="800" y="179" fill="#9eabbc" font-size="12">enable = 1</text>
+    <text x="979" y="179" fill="#ff747b" font-size="12">direction = 1 (UP)</text>
+    <path d="M623 234H852V207H1157" stroke="#3c4757" stroke-width="2" fill="none"/>
+    <path d="M852 234V207" stroke="#ff5058" stroke-width="3"/>
+    <text x="623" y="204" fill="#8b99ac" font-size="11">clk</text>
+    <circle cx="852" cy="207" r="4" fill="#ff5058"/>
+    <text x="864" y="253" fill="#c0c9d5" font-size="13">State updates on rising edge</text>
+    <text x="623" y="282" fill="#8b99ac" font-size="12">Logical verification: tested widths 1–16</text>
+  </g>
+</svg>
